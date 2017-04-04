@@ -15,7 +15,7 @@ type: The type of message... you can either do numbers or strings... Strings you
 
 message: Well... this is the message you want to send... you should get this part...
 
-### Code example
+## Code example
 
 `PBusiness.NotifySystem(ply, "success", "Good job! You did it!")`
 
